@@ -1,0 +1,63 @@
+/* Estilos generales del cuerpo de la página */
+body {
+    font-family: Arial, sans-serif; /* Fuente principal del sitio */
+    background: #f4f7fb; /* Color de fondo suave */
+    margin: 0; /* Elimina márgenes por defecto */
+    padding: 20px; /* Espaciado interno general */
+    text-align: center; /* Centra el contenido en línea */
+}
+
+/* Estilos para encabezados principales */
+h1, h2 {
+    color: #2c3e50; /* Color oscuro elegante para títulos */
+}
+
+/* Contenedor del formulario */
+.form-contenedor {
+    background: white; /* Fondo blanco */
+    width: 350px; /* Ancho fijo */
+    margin: auto; /* Centrado horizontal */
+    padding: 25px; /* Espaciado interno */
+    border-radius: 12px; /* Bordes redondeados */
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1); /* Sombra suave */
+}
+
+/* Estilos para los campos de entrada */
+input {
+    width: 90%; /* Ocupa la mayor parte del contenedor */
+    padding: 12px; /* Espaciado interno */
+    border: 1px solid #ccc; /* Borde gris claro */
+    border-radius: 8px; /* Bordes redondeados */
+}
+
+/* Estilos para botones */
+button {
+    background: #3498db; /* Color azul principal */
+    color: white; /* Texto en blanco */
+    border: none; /* Sin borde */
+    padding: 12px 18px; /* Espaciado interno */
+    border-radius: 8px; /* Bordes redondeados */
+    cursor: pointer; /* Cambia el cursor al pasar */
+}
+
+/* Efecto hover para botones */
+button:hover {
+    background: #2980b9; /* Azul más oscuro al pasar el mouse */
+}
+
+/* Contenedor de la lista */
+.ul-contenedor {
+    width: 60%; /* Ancho relativo */
+    margin: auto; /* Centrado */
+    margin-top: 20px; /* Separación superior */
+}
+
+/* Estilos para cada elemento de lista */
+li {
+    background: white; /* Fondo blanco */
+    list-style: none; /* Elimina viñetas */
+    padding: 15px; /* Espaciado interno */
+    margin: 10px 0; /* Separación entre elementos */
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.08); /* Sombra ligera */
+}
