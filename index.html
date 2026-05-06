@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesindex.css">
+    <title>Inventario de Productos</title>
+</head>
+<body>
+
+    <input type="hidden" id="productoId">
+
+    <h1>Inventario de Productos</h1>
+
+    <div class="form-contenedor">
+        <input type="text" id="producto" placeholder="Producto"><br><br>
+        <input type="number" id="precio" placeholder="Precio"><br><br>
+        <input type="number" id="cantidad" placeholder="Cantidad"><br><br>
+        <button onclick="guardarProducto()">Guardar Producto</button><br><br>
+    </div>
+
+    <h2>Lista de Productos</h2>
+
+    <div class="ul-contenedor">
+        <ul id="listaProductos"></ul>
+    </div>
+    
+    <button onclick="cerrarSesion()">Cerrar sesión</button>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
